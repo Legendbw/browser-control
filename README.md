@@ -1,4 +1,4 @@
-# browser-control
+# browser-control  让AI接管你的Edge浏览器
 
 > 一个 Claude Code / Playwright MCP 技能：让 AI 直接读取并操作你**已登录**的本机 Edge 浏览器。
 
